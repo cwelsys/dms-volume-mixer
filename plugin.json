@@ -2,27 +2,18 @@
   "id": "volumeMixer",
   "name": "Volume Mixer",
   "description": "Standalone volume mixer for your bar",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "author": "cwel",
   "repo": "https://github.com/cwelsys/dms-volume-mixer",
   "icon": "tune",
   "license": "MIT",
   "component": "./VolumeMixer.qml",
   "settings": "./VolumeMixerSettings.qml",
-  "permissions": [
-    "settings_read",
-    "settings_write"
-  ],
-  "capabilities": [
-    "dankbar-widget"
-  ],
+  "permissions": ["settings_read", "settings_write"],
+  "capabilities": ["dankbar-widget"],
   "category": "utilities",
-  "requires_dms": ">=2.0.0",
+  "requires_dms": ">=2.2.0",
   "dependencies": [],
-  "compositors": [
-    "any"
-  ],
-  "distro": [
-    "any"
-  ]
+  "compositors": ["any"],
+  "distro": ["any"]
 }

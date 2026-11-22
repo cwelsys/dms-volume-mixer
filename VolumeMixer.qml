@@ -22,7 +22,7 @@ PluginComponent {
     // Keep stream-node .properties populated at all times so grouping/resolution
     // (StreamIdentity.buildGroups) sees real props the moment the popout opens.
     // A PwNode's properties map is empty until a PwObjectTracker binds it.
-    readonly property var trackedStreamNodes: Pipewire.nodes.values.filter(n => n.audio && n.isSink && n.isStream && n.name !== "quickshell")
+    readonly property var trackedStreamNodes: Pipewire.nodes.values.filter(n => n.audio && n.isSink && n.isStream && !AudioService.isOwnStream(n))
 
     PwObjectTracker { objects: root.trackedStreamNodes }
 
